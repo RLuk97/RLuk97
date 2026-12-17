@@ -13,7 +13,7 @@ E-commerce completo em produção para loja de cosméticos (Natura, Avon e O Bot
 
 `JavaScript` · `Node.js` · `Vercel` · [Repositório](https://github.com/RLuk97/LojadaEliane)
 
-### 💻 [RLD Code — site institucional](https://rldcode.com.br)
+### 💻 [RLD Code - site institucional](https://rldcode.com.br)
 Site da minha empresa de tecnologia: animações interativas, painel de demonstração clicável, portfólio de projetos e orçamento rápido pelo WhatsApp.
 
 `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · [Repositório](https://github.com/RLuk97/rld-code-institucional)
