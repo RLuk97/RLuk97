@@ -1,6 +1,6 @@
 # Ryan Lucas
 
-Desenvolvedor Full Stack de Manaus/AM, à frente da **RLD Code** - soluções digitais sob medida para empresas: sites, sistemas, aplicativos e automações.
+Desenvolvedor Full Stack de Manaus/AM, à frente da **RLD Code** — soluções digitais sob medida para empresas: sites, sistemas, aplicativos e automações.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ryanlucas--ti-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryanlucas-ti/)
 [![Instagram](https://img.shields.io/badge/Instagram-@rld__code-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/rld_code)
@@ -13,7 +13,7 @@ E-commerce completo em produção para loja de cosméticos (Natura, Avon e O Bot
 
 `JavaScript` · `Node.js` · `Vercel` · [Repositório](https://github.com/RLuk97/LojadaEliane)
 
-### 💻 [RLD Code — site institucional](https://rld-code-institucional-phi.vercel.app)
+### 💻 [RLD Code — site institucional](https://rldcode.com.br)
 Site da minha empresa de tecnologia: animações interativas, painel de demonstração clicável, portfólio de projetos e orçamento rápido pelo WhatsApp.
 
 `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · [Repositório](https://github.com/RLuk97/rld-code-institucional)
@@ -32,7 +32,7 @@ Site da minha empresa de tecnologia: animações interativas, painel de demonstr
 - **SaaS PetClinic** — plataforma de gestão para clínicas veterinárias (React, TypeScript, Tailwind CSS)
 - **Gestão de Frota** — veículos e manutenções, com regras de negócio (React, Node.js, SQL) · [demo](https://gestfrota.vercel.app)
 
-## 🎯 Objetivos para 2027
+## 🎯 Objetivos para 2026
 
 - Aprofundar arquiteturas distribuídas e escalabilidade
 - Integrar CI/CD avançado ao fluxo de trabalho
