@@ -1,6 +1,6 @@
 # Ryan Lucas
 
-Desenvolvedor Full Stack de Manaus/AM, à frente da **RLD Code** — soluções digitais sob medida para empresas: sites, sistemas, aplicativos e automações.
+Desenvolvedor Full Stack de Manaus/AM, à frente da **RLD Code** - soluções digitais sob medida para empresas: sites, sistemas, aplicativos e automações.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ryanlucas--ti-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryanlucas-ti/)
 [![Instagram](https://img.shields.io/badge/Instagram-@rld__code-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/rld_code)
